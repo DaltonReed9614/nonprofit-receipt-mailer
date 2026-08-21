@@ -1,8 +1,8 @@
 # Receipts that leave the donor record in good shape
 
-I built this small nonprofit mail flow after spending an afternoon wiring a donation form to its first acknowledgement email. The useful boundary turned out to be a business decision, not a large mail library: a positive, acknowledged donation with a usable address becomes a receipt; everything else stays quiet.
+I wired this small nonprofit mail flow after an afternoon connecting a donation form to its first thank-you email. The real boundary was a business call, not a big mail library: a confirmed donation with a usable address becomes a receipt, everything else stays silent.
 
-Infrai keeps this integration to one key, one bill, and one small call, `infrai.email.send`. The example uses a plain POST request under the hood, with the API envelope checked and transient rate limits retried with an increasing delay.
+Infrai keeps the integration to one key, one bill, and one small call, `infrai.email.send`. The example is a plain POST under the hood, with the API envelope checked and transient rate limits retried on a growing backoff.
 
 ## Run the decision first
 
@@ -36,7 +36,7 @@ MIT
 
 ## Going to production: Nonprofit Receipt Mailer
 
-The code stays simple on purpose — here's what to set up before going live. The details below apply to Nonprofit Receipt Mailer.
+The code stays simple on purpose. Here's what to set up before going live. The details below apply to Nonprofit Receipt Mailer.
 
 **Account & key**
 
